@@ -1,0 +1,77 @@
+{
+  "archive_url": "https://qarena.ai/proofs/distill/tri96-k4-p1000/distill-strict-dsouvage-20261230.zip",
+  "archive": {
+    "sha256": "cca0827626ede12ad376f1dad400504eec6e6ef0f20f39d9a88cbf4397efcf4a",
+    "bytes": 6453267
+  },
+  "instances": [
+    {
+      "instance": "distill/tri96-k1-d5-p100",
+      "title": "One-output T-state distillation, distance 5, p = 1/100",
+      "result": "cost ≈ 80.1806634997",
+      "url": "https://qarena.ai/b/distill/leaderboard?i=tri96-k1-d5-p100",
+      "proof": "https://qarena.ai/proofs/distill/tri96-k4-p1000/distill-strict-dsouvage-20261230.zip",
+      "date": "2026-12-30",
+      "method": "Exact triorthogonal classification search (C++/Python), exact fractions & Lean 4.36.0 arithmetic"
+    },
+    {
+      "instance": "distill/tri96-k4-p1000",
+      "title": "Four-output T-state distillation, p = 1/1000",
+      "result": "cost ≈ 11.4950573776",
+      "url": "https://qarena.ai/b/distill/leaderboard?i=tri96-k4-p1000",
+      "proof": "https://qarena.ai/proofs/distill/tri96-k4-p1000/distill-strict-dsouvage-20261230.zip",
+      "date": "2026-12-30",
+      "method": "Exact triorthogonal classification search (C++/Python), exact fractions & Lean 4.36.0 arithmetic"
+    }
+  ],
+  "files": {
+    "distill-strict/README.md": {
+      "bytes": 5471,
+      "sha256": "70167a56295653e8672dd5d346ef53c2457af72e28a5147c0046a307f417772f"
+    },
+    "distill-strict/Strict.lean": {
+      "bytes": 6604,
+      "sha256": "92f3f1e4797f0f7eccb6abc8388025face959ee414e9fdc7099f37bfd9da53fb"
+    },
+    "distill-strict/audit.py": {
+      "bytes": 4397,
+      "sha256": "b80b6cf4bc19f7e1d89f47edd27e35a6534c4aa4798f3a1930a3bea1df4a1416"
+    },
+    "distill-strict/carlossepulvedamonsalves-45.json": {
+      "bytes": 567,
+      "sha256": "81a0d026ca6402869d5510b8fe9f3495a637505d89064580a2723866b122d62c"
+    },
+    "distill-strict/check.py": {
+      "bytes": 11505,
+      "sha256": "fc0c3def9438f4b328e9257c1f2f4e65f927e1e32659cb2f76a208a50219cd1f"
+    },
+    "distill-strict/christopherhamilton_r-43.json": {
+      "bytes": 740,
+      "sha256": "694d9e62777af442f76378cc49c2cd10ba1cabbd834a25f8d6015ca00bd4d2d0"
+    },
+    "distill-strict/lean-toolchain": {
+      "bytes": 25,
+      "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a"
+    },
+    "distill-strict/length50.utspace": {
+      "bytes": 18674304,
+      "sha256": "465f35e7410ddac3e8139d3ecf7d01081bfa6c6b293b3c202186dd67af7c9dc6"
+    },
+    "distill-strict/proof.md": {
+      "bytes": 14750,
+      "sha256": "7e7ae5ed5b630321593188e6808be886be6968b1f8f0e787272f6da32cf268a4"
+    },
+    "distill-strict/strict_classes.py": {
+      "bytes": 6500,
+      "sha256": "cf687bde2cdd3a4119c56e14fde1942db5f1152d5c23422e50136b927723c081"
+    },
+    "distill-strict/tables.utspace": {
+      "bytes": 1436704,
+      "sha256": "2d530f72e98116e95364df3206d7dd7756c8399e8efaacbdb3c2431e5a42abb9"
+    },
+    "distill-strict/through48.utspace": {
+      "bytes": 2166446,
+      "sha256": "ea1e61e3045bbfe6e605bdf4699b08499ffc0106393e11bf1a95039bbc77ac47"
+    }
+  }
+}
